@@ -54,3 +54,27 @@ Rates are manually stored in the program and are approximate. They are not live 
 
 **Language:** C  
 **Base Currency:** INR
+
+
+### 4. Personal Expense Analyzer (C)
+
+A simple expense analyzer built using C that records and analyses personal expenses.
+
+### Features
+- User-defined number of expenses
+- Stores expenses using arrays
+- Calculates total expenditure
+- Calculates average expense
+- Identifies highest and lowest expenses
+- Basic input validation
+
+### Concepts Used
+- C arrays
+- `for` loops
+- Conditional statements
+- Variables and data types
+- Arithmetic operations
+- Basic input/output
+
+**Language:** C
+
