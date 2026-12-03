@@ -78,3 +78,26 @@ A simple expense analyzer built using C that records and analyses personal expen
 
 **Language:** C
 
+### 5. Stock Portfolio Performance Analyzer (C)
+
+A C program that analyzes individual stock performance and overall portfolio returns.
+
+### Features
+- User-defined number of stocks
+- Stores stock names, share quantities and prices
+- Calculates individual stock investments and current values
+- Calculates individual profit/loss and percentage returns
+- Calculates overall portfolio performance
+- Identifies best and worst performing stocks
+
+### Concepts Used
+- C arrays and 2D character arrays
+- `for` loops
+- Conditional statements
+- Array indexing
+- Variables and data types
+- Arithmetic operations
+- Basic input/output
+
+**Language:** C
+
